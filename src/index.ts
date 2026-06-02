@@ -22,7 +22,7 @@ import crypto from "crypto";
 
 // ── Constants ─────────────────────────────────────────────────────────────────
 const XAI_API_BASE = "https://api.x.ai/v1";
-const DEFAULT_MODEL = "grok-2-image";
+const DEFAULT_MODEL = "aurora";
 const CODE_TTL_MS = 10 * 60 * 1000; // 10 minutes
 
 // ── In-memory OAuth stores ────────────────────────────────────────────────────
